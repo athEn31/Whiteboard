@@ -1,0 +1,38 @@
+[
+  {
+    "id": "physics-circuit-001",
+    "title": "Simple Circuit",
+    "description": "Basic electrical circuit with battery and resistor showing voltage and resistance",
+    "category": "Physics",
+    "tags": ["electricity", "circuit", "voltage", "resistance", "ohm's law"],
+    "thumbnailPath": "/diagrams/Physics/simple-circuit.png",
+    "excalidrawPath": "/diagrams/Physics/simple-circuit.excalidraw",
+    "author": "System",
+    "created": "2025-11-29",
+    "modified": "2025-11-29"
+  },
+  {
+    "id": "physics-pendulum-001",
+    "title": "Simple Pendulum",
+    "description": "Pendulum diagram showing mass, string, and gravitational force",
+    "category": "Physics",
+    "tags": ["mechanics", "pendulum", "gravity", "oscillation", "period"],
+    "thumbnailPath": "/diagrams/Physics/pendulum.png",
+    "excalidrawPath": "/diagrams/Physics/pendulum.excalidraw",
+    "author": "System",
+    "created": "2025-11-29",
+    "modified": "2025-11-29"
+  },
+  {
+    "id": "physics-force-001",
+    "title": "Newton's Second Law",
+    "description": "Force diagram showing F=ma with applied force and acceleration",
+    "category": "Physics",
+    "tags": ["mechanics", "force", "acceleration", "newton's law", "f=ma"],
+    "thumbnailPath": "/diagrams/Physics/newtons-law.png",
+    "excalidrawPath": "/diagrams/Physics/newtons-law.excalidraw",
+    "author": "System",
+    "created": "2025-11-29",
+    "modified": "2025-11-29"
+  }
+]
